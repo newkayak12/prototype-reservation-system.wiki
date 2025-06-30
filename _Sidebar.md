@@ -9,4 +9,4 @@
 - [System Design](System-Design)
 
 # DDD
-- [Event Storming)(Event-Storming)
+- [Event Storming](Event-Storming)
