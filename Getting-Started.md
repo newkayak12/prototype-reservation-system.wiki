@@ -26,7 +26,7 @@
   - restdoc
   - swagger-ui
 
-## ERDiagram
+# ERDiagram
 ```mermaid
 ---
 title: prototype-user-context
