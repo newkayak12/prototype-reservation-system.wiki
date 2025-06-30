@@ -12,3 +12,4 @@
 # Documents
 - [Request](Request)
 - [Event Storming](Event-Storming)
+- [ERDiagram](ERD)
