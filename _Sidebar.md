@@ -1,4 +1,4 @@
 - [Home](Home)
 - [Getting Started](Getting-Started)
 - [Architecture](Architecture)
-- [System Design](Architecture)
+- [System Design](System-Design)
