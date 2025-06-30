@@ -7,3 +7,6 @@
 # 디자인
 - [Architecture](Architecture)
 - [System Design](System-Design)
+
+# DDD
+- [Event Storming)(Event-Storming)
