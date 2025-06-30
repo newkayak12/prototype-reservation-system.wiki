@@ -9,6 +9,6 @@
 - [Architecture](Architecture)
 - [System Design](System-Design)
 
-# DDD
+# Documents
 - [Request](Request)
 - [Event Storming](Event-Storming)
