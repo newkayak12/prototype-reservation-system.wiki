@@ -64,4 +64,9 @@ graph LR
   PortOut --> ExternalSystem
   UseCase --> Domain
 ```
-
+## 3. module 구조
+- `adapter-module`: 컨트롤러, API, 외부 연동
+- `application-module`: 실행 환경, 설정 파일
+- `core-module`: 도메인 및 서비스 계층
+- `shared-module`: 공통 유틸 및 설정 -> 이것 저것 담는 모듈이 되지 않도록 경계한다.
+- `test-module`: 테스트에서 공통으로 사용하는 유틸리티를 모아둔다.
