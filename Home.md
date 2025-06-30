@@ -1,1 +1,3 @@
-Welcome to the prototype-reservation-system wiki!
+# 음식점 예약 시스템 프로토타이핑
+### <q>부제: 공부한 것 실제로 고민하고 구현해보기</q>
+
